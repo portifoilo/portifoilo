@@ -1,66 +1,140 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="site3.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-  
-  <style>
-    #menu {
-      display: none;
-      background: #f0f0f0;
-      width: 25px;
-       height: 25px;
- 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projetos desenvolvidos por Pedro Henrique Rocha de Souza em HTML, CSS, JavaScript e layouts responsivos.">
+  <meta name="theme-color" content="#f7f1eb">
+  <title>Projetos | Pedro Rocha</title>
+  <script>
+    if (localStorage.getItem('portfolio-theme') === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
     }
-  </style>
+  </script>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <button id="toggleButton">Mostrar Menu</button>
-  <div id="menu">
-    <p> 
-        <div class=" transparente">
-            <button id="toggle" class="button"> toggle</button>
-           
-      
-        <div id="texto2">
-            <p class="centro"><a href="habilidade.html">habilidades</a></p>
-            <p class="centro"><a href="PAGINA3.html">contato</a></p>
-            <p class="centro"><a href="index.html">home</a></p>
-            <p class="centro"><a href="formulario.html">formulario</a></p>
-    
-        </div>
-    </div></p>
-  </div>
-  <script src="script.js"></script>
-
-
-   
-    <main>
-
-    <div id="corpo">
-        <div class="div1">
-             <img src="744f62c497e702cd6f1000cc5bc29ba2.png" alt="-" class="imagem1">
-             <p class="imagem3">https://pedro976.github.io/site-delivre/</p> 
-        </div>
-         <div class="imagem4">
-           <img src="886da24079451b87491ccf332b9f4479.png" alt="-" class="imagem4">
-          <p class="texto2">https://github.com/pedro976/site-tabela.git</p>
-        </div>
-
-        <div class="imagem5">
-            <img src="9544138f2ed1b9e0f1d8c931c93999ab.png" alt="-" class="imagem5">
-            <p class="texto3">https://github.com/pedro976/site-dixplay-flex.git</p>
-        </div>
-        <div class="imagem6">
-            <img src="a0f7fa13663011d5b318ef2047316640.png" alt="-" class="imagem6">
-            <p class="texto4"> https://66ab63c27c4d90c5706ca3c4--dancing-seahorse-a2a143.netlify.app/</p>    
-            <script src="indes.js"></script>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Pedro Rocha, início">PR<span>.</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="page2.html" aria-current="page">Projetos</a>
+      <a href="habilidade.html">Habilidades</a>
+      <a href="PAGINA3.html">Contato</a>
+      <a class="mobile-only-cta" href="formulario.html">Vamos conversar ↗</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Alternar tema" aria-pressed="false">Modo escuro</button>
+      <a class="header-link" href="formulario.html">Vamos conversar <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
     </div>
-</div>
-</main>  
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Portfólio completo</p>
+        <h1 id="page-title">Projetos que marcam<br>minha <span>evolução.</span></h1>
+        <p class="hero-description">Aqui estão reunidos os projetos recentes em destaque e exercícios anteriores de front-end, Flexbox, Grid e construção de páginas.</p>
+      </div>
+    </section>
+
+    <section class="page-section section-wrap" aria-label="Lista de projetos">
+      <div class="filter-bar" role="group" aria-label="Filtrar projetos por categoria">
+        <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Todos (6)</button>
+        <button class="filter-chip" type="button" data-filter="frontend" aria-pressed="false">Front-end (4)</button>
+        <button class="filter-chip" type="button" data-filter="layout" aria-pressed="false">Layout (2)</button>
+      </div>
+
+      <div class="project-grid">
+        <a class="project-card" data-category="frontend" href="http://127.0.0.1:5501/index.html" target="_blank" rel="noreferrer">
+          <div class="project-image">
+            <img src="Captura de tela de 2026-10-05 16-44-42.png" alt="Prévia do site da churrascaria Espetinho do Pedrão" loading="lazy">
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="project-meta"><span>Landing page · churrasco</span><span>01</span></div>
+          <h3>Espetinho do Pedrão</h3>
+          <p>Página institucional acolhedora com cardápio, história e foco na experiência de sabor da marca.</p>
+          <span class="project-url">Servidor local (porta 5501)</span>
+        </a>
+
+        <a class="project-card" data-category="frontend" href="http://127.0.0.1:5503/index.html" target="_blank" rel="noreferrer">
+          <div class="project-image">
+            <img src="Captura de tela de 2026-10-05 16-45-12.png" alt="Prévia do portfólio de fotografia ELIT PHOTO" loading="lazy">
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="project-meta"><span>Portfólio · fotografia</span><span>02</span></div>
+          <h3>ELIT PHOTO</h3>
+          <p>Identidade editorial elegante com modo escuro para destacar fotografia, biografia e destaques.</p>
+          <span class="project-url">Servidor local (porta 5503)</span>
+        </a>
+
+        <a class="project-card" data-category="frontend" href="https://pedro976.github.io/site-delivre/" target="_blank" rel="noreferrer">
+          <div class="project-image">
+            <div class="project-placeholder" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+              <strong>Site Delivery</strong>
+              <span>Publicado no GitHub Pages</span>
+            </div>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="project-meta"><span>Front-end · delivery</span><span>03</span></div>
+          <h3>Site Delivery</h3>
+          <p>Interface de pedidos e cardápio criada para praticar estruturação HTML, estilos e publicação web.</p>
+          <span class="project-url">pedro976.github.io/site-delivre</span>
+        </a>
+
+        <a class="project-card" data-category="frontend" href="https://66ab63c27c4d90c5706ca3c4--dancing-seahorse-a2a143.netlify.app/" target="_blank" rel="noreferrer">
+          <div class="project-image">
+            <img src="imagens/projeto-ogani.png" alt="Prévia da loja orgânica Ogani" loading="lazy">
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="project-meta"><span>Front-end · CSS Grid</span><span>04</span></div>
+          <h3>Ogani — Loja Orgânica</h3>
+          <p>Reprodução de vitrine de produtos orgânicos com foco em organização visual usando CSS Grid.</p>
+          <span class="project-url">dancing-seahorse-a2a143.netlify.app</span>
+        </a>
+
+        <a class="project-card" data-category="layout" href="https://github.com/pedro976/site-tabela" target="_blank" rel="noreferrer">
+          <div class="project-image">
+            <img src="imagens/projeto-cotemig.png" alt="Prévia da página institucional inspirada no Cotemig feita com tabela" loading="lazy">
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="project-meta"><span>Layout · tabela HTML</span><span>05</span></div>
+          <h3>Site Tabela — Cotemig</h3>
+          <p>Estudo de posicionamento e formulário de matrícula utilizando estrutura de tabelas em HTML.</p>
+          <span class="project-url">github.com/pedro976/site-tabela</span>
+        </a>
+
+        <a class="project-card" data-category="layout" href="https://github.com/pedro976/site-dixplay-flex" target="_blank" rel="noreferrer">
+          <div class="project-image">
+            <img src="imagens/projeto-fotografia-flex.png" alt="Prévia do layout de fotografia feito com Flexbox" loading="lazy">
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="project-meta"><span>Layout · Flexbox</span><span>06</span></div>
+          <h3>Portfólio Display Flex</h3>
+          <p>Página de fotografia com barra lateral fixa e área principal em tela cheia usando CSS Flexbox.</p>
+          <span class="project-url">github.com/pedro976/site-dixplay-flex</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="contact-strip">
+      <p>Quer conversar sobre algum projeto?</p>
+      <a href="formulario.html">Enviar mensagem <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="index.html" aria-label="Pedro Rocha, início">PR<span>.</span></a>
+    <p>Feito por Pedro Rocha <span aria-hidden="true">·</span> 2026</p>
+    <a href="#page-title">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
